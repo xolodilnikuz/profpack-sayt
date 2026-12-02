@@ -366,6 +366,10 @@ h3{font-size:clamp(24px,2.1vw,30px);font-stretch:85%;line-height:1.05}
 .ftr a{text-decoration:none}
 .ftr a:hover{color:#fff}
 .ftr__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);font-size:14px}
+/* sayt muallifi — eng pastda, o‘rtada: «Powered by» + Asoschi logotipi (components/Credit.jsx) */
+.ftr__credit{display:flex;align-items:center;gap:10px;width:fit-content;margin:26px auto 0;font-size:13px;color:rgba(226,231,255,.6);transition:color .2s}
+.ftr__credit svg{display:block;width:auto;height:20px;color:rgba(255,255,255,.92);transition:color .2s}
+.ftr__credit:hover svg{color:#fff}
 
 /* ---------- responsive ---------- */
 @media (max-width:980px){

@@ -60,3 +60,6 @@ export const VERIFY = {
 // robots.txt va sitemap.xml ham shu manzil bilan yaratiladi.
 // apps-script/Code.gs dagi SITE_URL bilan bir xil bo‘lsin — Telegram bot shu havolani yuboradi.
 export const SITE_URL = 'https://www.profpack.uz/';
+
+// sayt muallifi — footer'ning eng pastidagi «Powered by» havolasi (components/Credit.jsx)
+export const CREDIT = { name: 'Asoschi', url: 'https://asoschi.com/' };

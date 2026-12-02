@@ -3,6 +3,7 @@ import { common, footer, FOOTER_NAV, TOPICS, topicsCommon } from '../i18n/texts'
 import { HOME, PAGES } from '../data/pages.js';
 import { PHONE, TELEGRAM, EMAIL } from '../data/site.js';
 import { LogoLink } from './Logo.jsx';
+import Credit from './Credit.jsx';
 
 export default function Footer() {
   const { t, page, href } = useLang();
@@ -39,6 +40,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="ftr__bottom"><span>© <span id="year">{new Date().getFullYear()}</span> Profpack</span><span>{t(footer.rights)}</span></div>
+        <Credit />
       </div>
     </footer>
   );
